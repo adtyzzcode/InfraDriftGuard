@@ -3,3 +3,4 @@ Unified **Cloud Cost (FinOps) & Database Schema Drift Auditor** built with **Go*
 
 ## Terminal Preview
 ![InfraDriftGuard Demo](assets/demo.png)
+
