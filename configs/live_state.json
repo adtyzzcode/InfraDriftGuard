@@ -1,0 +1,7 @@
+﻿{
+  "resources": [
+    { "id": "vm-azure-ubuntu-01", "actual_state": "running" },
+    { "id": "rds-aws-sqlserver-01", "actual_state": "stopped" },
+    { "id": "tidb-serverless-cluster", "actual_state": "active" }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿{
+  "table": "bmkg_earthquakes",
+  "columns": ["id", "datetime_utc", "magnitude", "depth_km", "wilayah", "shakemap_url"]
+}
